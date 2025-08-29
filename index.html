@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>for teme revo</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- Animasi Selamat Datang -->
+  <div id="welcome-message">Selamat Datang!</div>
+
+  <header>
+    <div class="logo">🌐</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Our Profile</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Message Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="message">
+    <form id="contactForm" novalidate>
+      <input type="text" id="name" name="name" placeholder="Nama" />
+      <div id="nameError" class="error-message">Nama wajib diisi</div>
+
+      <input type="date" id="birthdate" name="birthdate" placeholder="Tanggal Lahir" />
+      <div id="birthdateError" class="error-message">Tanggal lahir wajib diisi</div>
+
+      <select id="gender" name="gender" >
+        <option value="">-- Pilih Jenis Kelamin --</option>
+        <option value="Laki-laki">Laki-Laki</option>
+        <option value="Perempuan">Perempuan</option>
+      </select>
+      <div id="genderError" class="error-message">Jenis kelamin wajib dipilih</div>
+
+      <textarea id="message" name="message" placeholder="Pesan" rows="4"></textarea>
+      <div id="messageError" class="error-message">Pesan wajib diisi</div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="info-box" id="infoBox">
+      <p><b>Current time:</b> kamis jam 20.00 malam </p>
+      <p><b>Name:</b> adeska raska riesfian </p>
+      <p><b>Gender:</b> Laki-Laki</p>
+      <p><b>Birth Date:</b> 4/30/2010</p>
+      <p><b>Message:</b> hanya pelajar smp yang mau mencoba al baru</p>
+    </div>
+  </section>
+
+  <footer>Created by raska riesfian</footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
